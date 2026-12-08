@@ -2,57 +2,276 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre mí - José Miguel Véliz</title>
+    <style>
+        /* Estilo general para todos los elementos */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f1f4f8;
+            color: #1f2933;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Encabezado con la barra de navegación */
+        header {
+            background-color: #1e293b;
+            position: sticky;
+            top: 0;
+        }
+
+        .navbar {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #ffffff;
+            font-size: 1.3rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: #38bdf8;
+        }
+
+        .menu {
+            display: flex;
+            gap: 8px;
+            list-style: none;
+        }
+
+        .menu a {
+            color: #cbd5e1;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 6px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .menu a:hover,
+        .menu a.activo {
+            background-color: #38bdf8;
+            color: #0f172a;
+        }
+
+        /* Contenido principal */
+        main {
+            flex: 1;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin: 35px 0 15px;
+            color: #1e293b;
+        }
+
+        p {
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .seccion {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            margin-bottom: 25px;
+        }
+
+        .seccion > h2:first-child {
+            margin-top: 0;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: #1e293b;
+            color: #94a3b8;
+            text-align: center;
+            padding: 18px;
+            font-size: 0.9rem;
+        }
+
+        /* Diseño responsivo: pantallas de menos de 600 px */
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .menu {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            main {
+                padding: 25px 15px;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+            }
+        }
+
+        .presentacion {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .presentacion img {
+            width: 300px;
+            max-width: 100%;
+            border-radius: 12px;
+        }
+
+        .columnas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .columnas h2 {
+            margin-top: 0;
+        }
+
+        li {
+            margin: 0 0 8px 22px;
+            line-height: 1.5;
+        }
+
+        /* Tabla del horario */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        caption {
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #1e293b;
+            color: #ffffff;
+            padding: 10px;
+            text-align: left;
+        }
+
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        tr:hover td {
+            background-color: #e0f2fe;
+        }
+
+        @media (max-width: 600px) {
+            .presentacion {
+                flex-direction: column;
+            }
+
+            th, td {
+                padding: 8px 5px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
 </head>
 <body>
-    <nav>
-        <a href="index.html">Inicio</a> |
-        <a href="sobre-mi.html">Sobre mí</a> |
-        <a href="contacto.html">Contacto</a>
-    </nav>
-    <hr>
-    <h1>Sobre mí</h1>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">José Miguel <span>Véliz</span></a>
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobre-mi.html" class="activo">Sobre mí</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <p>Estoy en cuarto semestre de Computación en la ESPAM, en Calceta. Me gusta entender cómo funcionan las cosas, así que paso bastante tiempo trasteando con la compu</p>
+    <main>
+        <section class="seccion presentacion">
+            <img src="imagenes/paisaje.jpg" alt="Montañas verdes bajo un cielo celeste">
+            <div>
+                <h1>Sobre mí</h1>
+                <p>Estoy en cuarto semestre de Computación en la ESPAM, en Calceta. Me gusta entender cómo funcionan las cosas, así que paso bastante tiempo trasteando con la compu</p>
+            </div>
+        </section>
 
-    <img src="imagenes/paisaje.jpg" alt="Montañas verdes bajo un cielo celeste" width="300">
+        <div class="columnas">
+            <section class="seccion">
+                <h2>Lo que me gusta</h2>
+                <ul>
+                    <li>Programar</li>
+                    <li>Bases de datos</li>
+                    <li>La inteligencia artificial</li>
+                    <li>Linux (lo uso todos los días)</li>
+                </ul>
+            </section>
 
-    <h2>Lo que me gusta</h2>
-    <ul>
-        <li>Programar</li>
-        <li>Bases de datos</li>
-        <li>La inteligencia artificial</li>
-        <li>Linux (lo uso todos los días)</li>
-    </ul>
+            <section class="seccion">
+                <h2>Lo que quiero hacer</h2>
+                <ol>
+                    <li>Terminar la carrera</li>
+                    <li>Hablar mejor inglés</li>
+                    <li>Trabajar de desarrollador</li>
+                </ol>
+            </section>
+        </div>
 
-    <h2>Lo que quiero hacer</h2>
-    <ol>
-        <li>Terminar la carrera</li>
-        <li>Hablar mejor inglés</li>
-        <li>Trabajar de desarrollador</li>
-    </ol>
+        <section class="seccion">
+            <h2>Mi horario</h2>
+            <table>
+                <caption>Horario semanal</caption>
+                <tr>
+                    <th>Día</th><th>Asignatura</th><th>Hora</th>
+                </tr>
+                <tr>
+                    <td>Lunes</td><td>Electrónica Básica</td><td>08:00</td>
+                </tr>
+                <tr>
+                    <td>Martes</td><td>Desarrollo de Software</td><td>08:00</td>
+                </tr>
+                <tr>
+                    <td>Miércoles</td><td>Modelado y Simulación</td><td>08:00</td>
+                </tr>
+                <tr>
+                    <td>Jueves</td><td>Inteligencia Artificial</td><td>09:00</td>
+                </tr>
+                <tr>
+                    <td>Viernes</td><td>Interfaces e Interacción Humano-Computador</td><td>09:00</td>
+                </tr>
+            </table>
+        </section>
+    </main>
 
-    <h2>Mi horario</h2>
-    <table border="1">
-        <caption>Horario semanal</caption>
-        <tr>
-            <th>Día</th><th>Asignatura</th><th>Hora</th>
-        </tr>
-        <tr>
-            <td>Lunes</td><td>Electrónica Básica</td><td>08:00</td>
-        </tr>
-        <tr>
-            <td>Martes</td><td>Desarrollo de Software</td><td>08:00</td>
-        </tr>
-        <tr>
-            <td>Miércoles</td><td>Modelado y Simulación</td><td>08:00</td>
-        </tr>
-        <tr>
-            <td>Jueves</td><td>Inteligencia Artificial</td><td>09:00</td>
-        </tr>
-        <tr>
-            <td>Viernes</td><td>Interfaces e Interacción Humano-Computador</td><td>09:00</td>
-        </tr>
-    </table>
+    <footer>
+        <p>© 2026 José Miguel Véliz · Computación, ESPAM MFL</p>
+    </footer>
 </body>
 </html>
